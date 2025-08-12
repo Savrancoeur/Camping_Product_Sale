@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Adventure Gear</title>
+    <meta name="description" content="Explore our wide range of high-quality camping and outdoor gear for your next adventure.">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/products.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/material-components-web@latest/dist/material-components-web.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="Camping Products Sales">
+                <span>Adventure Gear</span>
+            </a>
+            
+            
+            <nav class="main-nav">
+                <ul >
+                    <li><a href="index.html" >Home</a></li>
+                    <li><a href="products.html" class="active">Products</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
+                    <li><a href="aboutUs.html">About Us</a></li>
+                    <li><a href="contactUs.html" >Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="user-actions">
+                <a href="cart.html" class="cart-icon" aria-label="Shopping Cart">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-count">0</span>
+                </a>
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="register.html" class="btn btn-primary">Register</a>
+            </div>
+
+            <button class="mobile-menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="products-page">
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Our Products</h1>
+                <p>Find the perfect gear for your next adventure</p>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section class="products-section">
+            <div class="container">
+                <!-- Search and Filter Bar -->
+                <div class="products-toolbar">
+                    <div class="search-box">
+                        <input type="text" placeholder="Search products..." aria-label="Search products">
+                    </div>
+                    
+                    <div class="filter-options">
+                        <div class="filter-group">
+                            <select id="category-filter" class="form-select">
+                                <option value="">All Categories</option>
+                                <option value="tents">Tents</option>
+                                <option value="sleeping-bags">Sleeping Bags</option>
+                                <option value="backpacks">Backpacks</option>
+                                <option value="cooking">Cooking</option>
+                                <option value="clothing">Clothing</option>
+                                <option value="footwear">Footwear</option>
+                            </select>
+                        </div>
+                        
+                        <div class="filter-group">
+                            <select id="sort-by" class="form-select">
+                                <option value="featured">Featured</option>
+                                <option value="price-low">Price: Low to High</option>
+                                <option value="price-high">Price: High to Low</option>
+                                <option value="newest">Newest</option>
+                                <option value="rating">Top Rated</option>
+                            </select>
+                        </div>
+                        
+                        <button class="clear-filters btn-ripple" type="button" id="clear-filters">
+                            <i class="fas fa-times"></i>
+                            <span>Clear Filters</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Products Grid -->
+                <div class="products-grid">
+                    <!-- Tent 1 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/products/tent1.png" alt="Adventure Pro Tent">
+                            <div class="product-badge">Bestseller</div>
+                            <div class="product-actions">
+                                <button class="wishlist-btn" aria-label="Add to wishlist"><i class="far fa-heart"></i></button>
+                                <button class="quick-view-btn" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Tents</span>
+                            <h3 class="product-title">Adventure Pro 4P Tent</h3>
+                            <div class="product-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="review-count">(128)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$249.99</span>
+                                <span class="original-price">$299.99</span>
+                            </div>
+                            <button class="add-to-cart" 
+                                    data-id="tent-001" 
+                                    data-name="Adventure Pro Tent" 
+                                    data-price="249.99" 
+                                    data-sku="TENT-001" 
+                                    data-image="images/products/tent1.png">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Tent 2 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/products/tent2.png" alt="Summit Explorer Tent">
+                            <div class="product-badge">New</div>
+                            <div class="product-actions">
+                                <button class="wishlist-btn" aria-label="Add to wishlist"><i class="far fa-heart"></i></button>
+                                <button class="quick-view-btn" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Tents</span>
+                            <h3 class="product-title">Summit Explorer 2P</h3>
+                            <div class="product-rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="review-count">(84)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$189.99</span>
+                            </div>
+                            <button class="add-to-cart"
+                                    data-id="tent-002"
+                                    data-name="Summit Explorer 2P"
+                                    data-price="189.99"
+                                    data-sku="TENT-002"
+                                    data-image="images/products/tent2.png">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Tent 3 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/products/tent3.jpg" alt="Family Base Camp Tent">
+                            <div class="product-actions">
+                                <button class="wishlist-btn" aria-label="Add to wishlist"><i class="far fa-heart"></i></button>
+                                <button class="quick-view-btn" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Tents</span>
+                            <h3 class="product-title">Family Base Camp 6P</h3>
+                            <div class="product-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="review-count">(156)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$349.99</span>
+                                <span class="original-price">$399.99</span>
+                            </div>
+                            <button class="add-to-cart"
+                                    data-id="tent-003"
+                                    data-name="Family Base Camp 6P"
+                                    data-price="349.99"
+                                    data-sku="TENT-003"
+                                    data-image="images/products/tent3.jpg">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Tent 4 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/products/tent4.png" alt="Backpacker Ultra-Light">
+                            <div class="product-actions">
+                                <button class="wishlist-btn" aria-label="Add to wishlist"><i class="far fa-heart"></i></button>
+                                <button class="quick-view-btn" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Tents</span>
+                            <h3 class="product-title">Ultra-Light 1P</h3>
+                            <div class="product-rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="review-count">(93)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$199.99</span>
+                            </div>
+                            <button class="add-to-cart"
+                                    data-id="tent-004"
+                                    data-name="Ultra-Light 1P"
+                                    data-price="199.99"
+                                    data-sku="TENT-004"
+                                    data-image="images/products/tent4.png">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Sleeping Bag 1 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/products/sleepingbag1.png" alt="Arctic Comfort Sleeping Bag">
+                            <div class="product-badge">Best Value</div>
+                            <div class="product-actions">
+                                <button class="wishlist-btn" aria-label="Add to wishlist"><i class="far fa-heart"></i></button>
+                                <button class="quick-view-btn" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Sleeping Bags</span>
+                            <h3 class="product-title">Arctic Comfort -10°C</h3>
+                            <div class="product-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="review-count">(214)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$159.99</span>
+                                <span class="original-price">$189.99</span>
+                            </div>
+                            <button class="add-to-cart"
+                                    data-id="sleeping-001"
+                                    data-name="Arctic Comfort -10°C"
+                                    data-price="159.99"
+                                    data-sku="SLP-001"
+                                    data-image="images/products/sleepingbag1.png">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Sleeping Bag 2 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/products/sleepingbag2.png" alt="Trailblazer Sleeping Bag">
+                            <div class="product-actions">
+                                <button class="wishlist-btn" aria-label="Add to wishlist"><i class="far fa-heart"></i></button>
+                                <button class="quick-view-btn" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Sleeping Bags</span>
+                            <h3 class="product-title">Trailblazer 0°C</h3>
+                            <div class="product-rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="review-count">(142)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$129.99</span>
+                            </div>
+                            <button class="add-to-cart"
+                                    data-id="sleeping-002"
+                                    data-name="Trailblazer 0°C"
+                                    data-price="129.99"
+                                    data-sku="SLP-002"
+                                    data-image="images/products/sleepingbag2.png">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Stove 1 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/products/stove1.png" alt="Camp Chef Stove">
+                            <div class="product-badge">Bestseller</div>
+                            <div class="product-actions">
+                                <button class="wishlist-btn" aria-label="Add to wishlist"><i class="far fa-heart"></i></button>
+                                <button class="quick-view-btn" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Cooking</span>
+                            <h3 class="product-title">Camp Chef Explorer</h3>
+                            <div class="product-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="review-count">(187)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$79.99</span>
+                                <span class="original-price">$99.99</span>
+                            </div>
+                            <button class="add-to-cart"
+                                    data-id="stove-001"
+                                    data-name="Camp Chef Explorer"
+                                    data-price="79.99"
+                                    data-sku="STV-001"
+                                    data-image="images/products/stove1.png">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Stove 2 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/products/stove2.png" alt="Backpacker's Stove">
+                            <div class="product-actions">
+                                <button class="wishlist-btn" aria-label="Add to wishlist"><i class="far fa-heart"></i></button>
+                                <button class="quick-view-btn" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Cooking</span>
+                            <h3 class="product-title">Backpacker's Stove</h3>
+                            <div class="product-rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="review-count">(96)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$49.99</span>
+                            </div>
+                            <button class="add-to-cart"
+                                    data-id="stove-002"
+                                    data-name="Backpacker's Stove"
+                                    data-price="49.99"
+                                    data-sku="STV-002"
+                                    data-image="images/products/stove2.png">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-contact">
+                    <h3 class="footer-heading">Contact Us</h3>
+                    <address class="contact-info">
+                        <p><i class="fa-solid fa-map-pin"></i> 123 Outdoor Way, Adventure City, AC 12345</p>
+                        <p><i class="fa-solid fa-phone"></i> (555) 123-4567</p>
+                        <p><i class="fa-solid fa-envelope"></i> info@campingproductssales.com</p>
+                    </address>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Youtube"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-navigation">
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <ul class="footer-menu">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="#">Reviews</a></li>
+                        <li><a href="aboutUs.html">About Us</a></li>
+                        <li><a href="contactUs.html">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="copyright">
+                    &copy; 2023 Camping Products Sales. All rights reserved.
+                    <a href="privacy-policy.html" class="privacy-link">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/material-components-web@latest/dist/material-components-web.min.js"></script>
+    <script src="js/products.js"></script>
+</body>
+</html>

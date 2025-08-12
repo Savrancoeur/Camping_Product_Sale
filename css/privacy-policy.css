@@ -1,0 +1,93 @@
+/* Privacy Policy Page Styles */
+.privacy-policy {
+    padding: 4rem 0;
+    background-color: var(--surface-container-low);
+    min-height: calc(100vh - 300px);
+}
+
+.policy-header {
+    text-align: center;
+    margin-bottom: 3rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--outline-variant);
+}
+
+.policy-header h1 {
+    font-size: 2.5rem;
+    color: var(--on-surface);
+    margin-bottom: 1rem;
+}
+
+.last-updated {
+    color: var(--on-surface-variant);
+    font-size: 0.9rem;
+}
+
+.policy-content {
+    max-width: 900px;
+    margin: 0 auto;
+    background: var(--surface);
+    border-radius: 12px;
+    padding: 3rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* Download FAB Styles */
+.download-fab {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: var(--primary);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+    border: none;
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+.download-fab:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+.download-fab:active {
+    transform: translateY(-1px) scale(0.98);
+}
+
+.download-fab i {
+    font-size: 1.5rem;
+}
+
+.download-tooltip {
+    position: absolute;
+    right: 70px;
+    background: var(--on-surface);
+    color: var(--surface);
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 0.875rem;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.download-fab:hover .download-tooltip {
+    opacity: 1;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+    .download-fab {
+        bottom: 1.5rem;
+        right: 1.5rem;
+    }
+}
